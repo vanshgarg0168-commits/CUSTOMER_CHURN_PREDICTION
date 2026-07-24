@@ -112,6 +112,6 @@ The dataset contains customer information such as:
 
 ## Author
 
-**Name:** Yash Shrivastav
+**Name:** Vansh Agrawal
 
-**GitHub:** YashShrivastav-pixel
+**GitHub:** https://github.com/vanshgarg0168-commits 
